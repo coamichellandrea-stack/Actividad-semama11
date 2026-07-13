@@ -1,0 +1,22 @@
+Entidad: Causa
+
+Campos principales:
+- id
+- titulo
+- descripcion
+- fecha_creacion
+- estado
+
+Propósito:
+Almacenar las causas o problemáticas comunitarias que los usuarios pueden publicar y visualizar en la plataforma.
+
+Entidad: Apoyo
+
+Campos principales:
+- id
+- causa_id
+- usuario_id
+- fecha_apoyo
+
+Propósito:
+Registrar a los usuarios que apoyan cada causa para llevar un control de participación y mostrar el impacto comunitario.

@@ -1,0 +1,11 @@
+La interfaz de la plataforma tendría las siguientes secciones:
+
+1. Formulario para crear una causa: con campos para título, descripción y fecha.
+
+2. Vista de causas disponibles: una lista donde se muestran todas las causas publicadas con su título y descripción.
+
+3. Botón "Apoyar" en cada causa: para que los usuarios puedan unirse a la causa.
+
+4. Contador de apoyos: muestra cuántas personas han apoyado cada causa.
+
+La interfaz debe ser clara, simple y accesible. No debe mostrar datos privados de los usuarios, solo información pública de las causas.
